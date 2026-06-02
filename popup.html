@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎧 HyperGain X600</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app-container" id="app">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="logo">
+        <span class="logo-icon">🎧</span>
+        <div class="logo-text">
+          <h1>HyperGain</h1>
+          <span class="logo-badge">X600</span>
+        </div>
+      </div>
+      <button class="btn-icon" id="btn-settings" title="⚙️ Settings">
+        <span>⚙️</span>
+      </button>
+    </header>
+
+    <!-- Tab Info -->
+    <div class="tab-info" id="tab-info">
+      <span class="tab-icon">🌐</span>
+      <span class="tab-title" id="tab-title">Loading...</span>
+    </div>
+
+    <!-- Main Volume Display -->
+    <div class="volume-display" id="volume-display">
+      <div class="volume-ring">
+        <svg viewBox="0 0 120 120" class="volume-svg">
+          <circle class="volume-track" cx="60" cy="60" r="52" />
+          <circle class="volume-progress" id="volume-progress" cx="60" cy="60" r="52" />
+        </svg>
+        <div class="volume-center">
+          <span class="volume-icon" id="volume-icon">🔊</span>
+          <span class="volume-value" id="volume-value">100%</span>
+          <span class="volume-label">Amplification</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Status Bar -->
+    <div class="status-bar">
+      <div class="status-item">
+        <span class="status-dot" id="status-dot"></span>
+        <span class="status-text" id="status-text">Ready</span>
+      </div>
+      <div class="status-item">
+        <span>🎵</span>
+        <span id="active-elements">0 sources</span>
+      </div>
+    </div>
+
+    <!-- Slider Control -->
+    <div class="slider-section">
+      <div class="slider-labels">
+        <span>0%</span>
+        <span>300%</span>
+        <span>600%</span>
+      </div>
+      <div class="slider-container">
+        <input
+          type="range"
+          id="volume-slider"
+          min="0"
+          max="600"
+          value="100"
+          step="1"
+          aria-label="Volume amplification level"
+        />
+        <div class="slider-fill" id="slider-fill"></div>
+      </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="quick-actions">
+      <button class="action-btn" id="btn-mute" title="🔇 Toggle Mute">
+        <span class="action-icon" id="mute-icon">🔊</span>
+        <span class="action-label" id="mute-label">Mute</span>
+      </button>
+      <button class="action-btn action-primary" id="btn-reset" title="🔄 Reset to 100%">
+        <span class="action-icon">🔄</span>
+        <span class="action-label">Reset</span>
+      </button>
+      <button class="action-btn" id="btn-boost" title="🚀 Boost to 300%">
+        <span class="action-icon">🚀</span>
+        <span class="action-label">Boost</span>
+      </button>
+      <button class="action-btn" id="btn-max" title="🔥 Max 600%">
+        <span class="action-icon">🔥</span>
+        <span class="action-label">Max</span>
+      </button>
+    </div>
+
+    <!-- Presets -->
+    <div class="presets-section">
+      <span class="presets-label">⚡ Presets</span>
+      <div class="presets-row">
+        <button class="preset-chip" data-value="50">🤫 50%</button>
+        <button class="preset-chip active" data-value="100">🎵 100%</button>
+        <button class="preset-chip" data-value="150">📢 150%</button>
+        <button class="preset-chip" data-value="200">🔊 200%</button>
+        <button class="preset-chip" data-value="400">🎸 400%</button>
+        <button class="preset-chip" data-value="600">🤘 600%</button>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <span>🛡️ Zero tracking · 💻 Local only</span>
+      <span class="version">v1.0.0</span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

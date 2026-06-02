@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>⚙️ HyperGain X600 Settings</title>
+  <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+  <div class="settings-container">
+    <!-- Header -->
+    <header class="settings-header">
+      <div class="header-brand">
+        <span class="header-icon">🎧</span>
+        <div>
+          <h1>HyperGain X600</h1>
+          <span class="header-subtitle">Settings & Preferences</span>
+        </div>
+      </div>
+      <button class="btn-close" id="btn-close" title="Close settings">✕</button>
+    </header>
+
+    <!-- Settings Groups -->
+    <main class="settings-main">
+      <!-- Appearance -->
+      <section class="settings-group">
+        <div class="group-header">
+          <span class="group-icon">🎨</span>
+          <h2>Appearance</h2>
+        </div>
+        <div class="group-body">
+          <div class="setting-row">
+            <div class="setting-info">
+              <span class="setting-label">Theme</span>
+              <span class="setting-desc">Choose your preferred color scheme</span>
+            </div>
+            <select class="setting-select" id="setting-theme">
+              <option value="auto">🌓 Auto (System)</option>
+              <option value="dark">🌙 Dark Mode</option>
+              <option value="light">☀️ Light Mode</option>
+            </select>
+          </div>
+          <div class="setting-row">
+            <div class="setting-info">
+              <span class="setting-label">Animations</span>
+              <span class="setting-desc">Enable smooth UI transitions and effects</span>
+            </div>
+            <label class="toggle">
+              <input type="checkbox" id="setting-animations" checked>
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <!-- Audio -->
+      <section class="settings-group">
+        <div class="group-header">
+          <span class="group-icon">🔊</span>
+          <h2>Audio</h2>
+        </div>
+        <div class="group-body">
+          <div class="setting-row">
+            <div class="setting-info">
+              <span class="setting-label">Default Volume</span>
+              <span class="setting-desc">Starting amplification when opening a new tab</span>
+            </div>
+            <div class="setting-input-group">
+              <input type="number" id="setting-startup" min="0" max="600" value="100" class="setting-number">
+              <span class="input-suffix">%</span>
+            </div>
+          </div>
+          <div class="setting-row">
+            <div class="setting-info">
+              <span class="setting-label">Slider Step</span>
+              <span class="setting-desc">Increment size for volume adjustments</span>
+            </div>
+            <div class="setting-input-group">
+              <input type="number" id="setting-step" min="1" max="50" value="1" class="setting-number">
+              <span class="input-suffix">%</span>
+            </div>
+          </div>
+          <div class="setting-row">
+            <div class="setting-info">
+              <span class="setting-label">Notifications</span>
+              <span class="setting-desc">Show toast messages when changing volume</span>
+            </div>
+            <label class="toggle">
+              <input type="checkbox" id="setting-notifications" checked>
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <!-- Shortcuts -->
+      <section class="settings-group">
+        <div class="group-header">
+          <span class="group-icon">⌨️</span>
+          <h2>Keyboard Shortcuts</h2>
+        </div>
+        <div class="group-body">
+          <div class="shortcut-row">
+            <div class="shortcut-info">
+              <span class="shortcut-label">Open Popup</span>
+              <span class="shortcut-desc">Launch the volume control panel</span>
+            </div>
+            <kbd class="shortcut-key">Alt</kbd>
+            <span class="shortcut-plus">+</span>
+            <kbd class="shortcut-key">Shift</kbd>
+            <span class="shortcut-plus">+</span>
+            <kbd class="shortcut-key">V</kbd>
+          </div>
+          <div class="shortcut-row">
+            <div class="shortcut-info">
+              <span class="shortcut-label">Toggle Mute</span>
+              <span class="shortcut-desc">Quickly mute or unmute audio</span>
+            </div>
+            <kbd class="shortcut-key">Alt</kbd>
+            <span class="shortcut-plus">+</span>
+            <kbd class="shortcut-key">Shift</kbd>
+            <span class="shortcut-plus">+</span>
+            <kbd class="shortcut-key">M</kbd>
+          </div>
+          <div class="shortcut-row">
+            <div class="shortcut-info">
+              <span class="shortcut-label">Volume Up</span>
+              <span class="shortcut-desc">Increase by 10%</span>
+            </div>
+            <kbd class="shortcut-key">Alt</kbd>
+            <span class="shortcut-plus">+</span>
+            <kbd class="shortcut-key">Shift</kbd>
+            <span class="shortcut-plus">+</span>
+            <kbd class="shortcut-key">↑</kbd>
+          </div>
+          <div class="shortcut-row">
+            <div class="shortcut-info">
+              <span class="shortcut-label">Volume Down</span>
+              <span class="shortcut-desc">Decrease by 10%</span>
+            </div>
+            <kbd class="shortcut-key">Alt</kbd>
+            <span class="shortcut-plus">+</span>
+            <kbd class="shortcut-key">Shift</kbd>
+            <span class="shortcut-plus">+</span>
+            <kbd class="shortcut-key">↓</kbd>
+          </div>
+            <p class="about-desc">
+              A professional-grade browser extension that amplifies audio up to 600% using the Web Audio API.
+              Built with zero tracking, zero telemetry, and zero cloud dependencies.
+            </p>
+            <div class="about-badges">
+              <span class="badge">🛡️ Privacy First</span>
+              <span class="badge">💻 100% Local</span>
+              <span class="badge">🔓 Open Source</span>
+              <span class="badge">⚡ High Performance</span>
+            </div>
+          </div>
+          <div class="about-links">
+            <a href="#" class="about-link">📄 Documentation</a>
+            <a href="#" class="about-link">🐛 Report Issue</a>
+            <a href="#" class="about-link">⭐ Rate Extension</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer Actions -->
+    <footer class="settings-footer">
+      <button class="btn-secondary" id="btn-reset-defaults">↩️ Reset Defaults</button>
+      <button class="btn-primary" id="btn-save">💾 Save Changes</button>
+    </footer>
+  </div>
+
+  <div class="save-toast" id="save-toast">
+    <span>✅ Settings saved successfully!</span>
+  </div>
+
+  <script src="settings.js"></script>
+</body>
+</html>

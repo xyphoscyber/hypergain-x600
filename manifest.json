@@ -1,0 +1,84 @@
+{
+  "manifest_version": 3,
+  "name": "\ud83c\udfa7 HyperGain X600",
+  "version": "1.0.1",
+  "description": "Professional-grade audio amplifier boosting browser volume up to 600% with real-time Web Audio API processing.",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "\ud83c\udfa7 HyperGain X600"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "audio-engine.js",
+        "content.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "options_page": "settings.html",
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+V"
+      },
+      "description": "Open HyperGain X600 popup"
+    },
+    "toggle_mute": {
+      "suggested_key": {
+        "default": "Alt+Shift+M"
+      },
+      "description": "\ud83d\udd07 Toggle mute for current tab"
+    },
+    "volume_up": {
+      "suggested_key": {
+        "default": "Alt+Shift+Up"
+      },
+      "description": "\ud83d\udd0a Increase volume by 10%"
+    },
+    "volume_down": {
+      "suggested_key": {
+        "default": "Alt+Shift+Down"
+      },
+      "description": "\ud83d\udd09 Decrease volume by 10%"
+    }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "audio-engine.js"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}
